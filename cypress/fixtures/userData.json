@@ -6,5 +6,15 @@
   "userFail": {
     "username": "teste",
     "password": "teste"
+  },
+
+  "userInfo": {
+    "firstName": "Nome",
+    "middleName": "Sem nome do meio",
+    "lastName": "Sobrenome",
+    "employeeId": "123456",
+    "otherId": "654321",
+    "driversLicense": "123456789",
+    "dlExpirationDate": "2025-12-31"
   }
 }
