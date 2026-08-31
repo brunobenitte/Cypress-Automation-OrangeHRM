@@ -9,7 +9,7 @@ const dashboardPage = new DashboardPage()
 
 describe('Orange HRM Tests', () => {
 
-   it('User Info Update', () => {
+   it('Login - Success', () => {
     loginPage.acessLoginPage(),
     loginPage.loginWithAnyUser(userData.userSuccess.username, userData.userSuccess.password)
     dashboardPage.confirmDashboardPage( {force: true})
