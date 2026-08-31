@@ -9,6 +9,8 @@ const dashboardPage = new DashboardPage()
 const updateInfoPage = new UpdateInfoPage()
 const menu = new MenuPage()
 
+const Chance = require('chance');
+const chance = new Chance();
 
 describe('Orange HRM Tests', () => {
 
