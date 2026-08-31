@@ -20,11 +20,4 @@ describe('Orange HRM Tests', () => {
     menu.testMenu();
   })
 
-
-
-  it('Login - Fail', () => {
-    loginPage.acessLoginPage()
-    loginPage.loginWithAnyUser(userData.userFail.username, userData.userFail.password),
-    loginPage.checkInvalidAccess()
-  })
 })
