@@ -18,7 +18,7 @@ describe('Orange HRM Tests', () => {
     loginPage.acessLoginPage(),
     loginPage.loginWithAnyUser(userData.userSuccess.username, userData.userSuccess.password)
     dashboardPage.confirmDashboardPage( {force: true})
-    updateInfoPage.updateInfo(chance.first(), chance.last())
+    updateInfoPage.updateInfo(chance.first(), chance.name({ middle: true }), chance.last(), chance.cf(), chance.cpf(), chance.ssn(), chance.date({ string: true }))
     })
 
 })
